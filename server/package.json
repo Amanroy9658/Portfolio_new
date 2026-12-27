@@ -12,7 +12,7 @@
     "start": "node dist/server.js"
   },
   "keywords": [],
-   "author": "Aman",
+  "author": "Aman",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.6",
