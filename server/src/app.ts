@@ -1,4 +1,4 @@
-import express, type{express} from "express";
+import express, { type Express} from "express";
 import cors from "cors";
 import helmet from "helmet";
 
@@ -8,7 +8,7 @@ app.use(helmet());
 
 app.use(
     cors({
-        origin:"https://localhost:5173",
+        origin:"https://localhost:3000",
     })
 );
 

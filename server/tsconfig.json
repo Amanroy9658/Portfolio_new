@@ -41,9 +41,8 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-    "noimplicitAny": true,
     "strictNullChecks": true,
-    "nouncheckedIndexedAccess": true,
+    
     "forceConsistentCasingInFileNames": true,
    
 
